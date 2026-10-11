@@ -6,6 +6,8 @@ class Settings(BaseSettings):
     app_name: str = "Agentic IT Support Bot"
     app_env: str = "development"
     GROQ_API_KEY:str=""
+    GROQ_MODEL:str=""
+    DB_URL:str =""
     TAVILY_API_KEY:str=""
     PINECONE_DB_KEY:str=""
     PINECONE_INDEX_NAME:str=""
