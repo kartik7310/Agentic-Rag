@@ -11,6 +11,8 @@ class Settings(BaseSettings):
     PINECONE_INDEX_NAME:str=""
     PINECONE_NAMESPACE:str=""
     JINA_API_KEY:str=""
+    jina_api_key: str = ""
+    EMBEDDING_MODEL: str = "jina-embeddings-v2-base-en"
     TOP_K: int = 4
     MAX_RETRIES: int = 1
     ADMIN_API_KEY: str = "change-me"
